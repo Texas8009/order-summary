@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --blue100: hsl(225, 100%, 94%);
+  --blue700: hsl(245, 75%, 52%);
+  --blue50: hsl(225, 100%, 98%);
+  --blue950: hsl(223, 47%, 23%);
+  --gray600: hsl(224, 23%, 55%);
+  --white: #ffffff;
+  --red-hat: "Red Hat Display", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-image: url(/images/pattern-background-desktop.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-color: var(--blue100);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: var(--red-hat);
+  padding: 40px 0;
+}
+
+main {
+  width: 450px;
+  max-width: 90%;
+  background-color: var(--white);
+  border-radius: 20px;
+}
+
+.image img {
+  width: 100%;
+  border-radius: 20px 20px 0 0;
+}
+
+.content {
+  padding: 45px;
+}
+
+.text {
+  text-align: center;
+}
+
+.text h1 {
+  font-weight: 900;
+  opacity: 0.8;
+  margin-bottom: 16px;
+}
+
+.text p {
+  font-weight: 500;
+  color: var(--gray600);
+}
+
+.plan {
+  background-color: var(--blue50);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.plan a {
+  color: var(--blue700);
+  font-weight: 800;
+}
+
+.plan a:hover {
+  opacity: 0.7;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.annual h3 {
+  opacity: 0.8;
+  font-weight: 900;
+}
+
+.annual p {
+  color: var(--gray600);
+  margin-top: 4px;
+}
+
+.btns button {
+  width: 100%;
+  padding: 16px 0;
+  font-family: var(--red-hat);
+  font-size: 14px;
+  font-weight: 900;
+  border: none;
+}
+
+.btns button:first-child {
+  background-color: var(--blue700);
+  color: var(--white);
+  border-radius: 12px;
+}
+
+.btns button:first-child:hover{
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.btns button:last-child {
+  background-color: transparent;
+  color: var(--gray600);
+  margin-top: 8px;
+}
+
+@media screen and (max-width: 425px) {
+  .content {
+    padding: 30px;
+  }
+
+  .text h1 {
+    font-size: 28px;
+  }
+  .text p {
+    font-size: 14px;
+    line-height: 160%;
+  }
+
+  .plan {
+    padding: 16px;
+  }
+  .plan a {
+    font-size: 14px;
+  }
+  .annual h3 {
+    font-size: 16px;
+  }
+  .annual p {
+    font-size: 14px;
+  }
+  .price {
+    gap: 16px;
+  }
+}
